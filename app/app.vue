@@ -7,6 +7,7 @@
 <script setup>
 useHead({
     link: [
+        { rel: "icon", href: "/favicon.ico?v=2", type: "image/png" },
         { rel: "manifest", href: "/manifest.webmanifest" },
         { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
     ],
